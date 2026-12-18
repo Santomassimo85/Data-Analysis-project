@@ -13,14 +13,14 @@ An end-to-end customer segmentation project analyzing ~1 million UK retail trans
 3. **Preprocessing & Clustering:** Applied `np.log1p` transformation and `StandardScaler` normalization before running **K-Means**. Optimal cluster count **$K=4$** was validated via the Elbow Method and Silhouette Score (**0.365**).
 
 ## Key Segments & Insights
-| Segment | Share of Customers | Share of Revenue | Avg Spend |
-| **Champions (VIP)** | 20.25% (1,185) | 73.85% | £10,646 |
-| **At Risk** | 24.81% (1,452) | 16.35% | £1,924 |
-| **Promising / Trend-Driven** | 21.29% (1,246) | — | £842 |
-| **Hibernating / Price-Sensitive** | 33.66% (1,970) | — | £317 |
+- **Champions (VIP):** 20.25% of customers (1,185), averaging £10,646 each. They alone generate **73.85%** of total revenue.
+- **At Risk:** 24.81% of customers (1,452), averaging £1,924 each. They account for **16.35%** of revenue (~£2.79M) and have not purchased recently.
+- **Promising / Trend-Driven:** 21.29% of customers (1,246), averaging £842 each.
+- **Hibernating / Price-Sensitive:** 33.66% of customers (1,970), averaging £317 each.
 
-- **80/20 Rule:** *Champions* alone generate **73.85%** of total revenue; combined with top *At Risk* buyers, roughly **25% of customers drive 80% of sales**.
-- **Retention Risk:** *At Risk* customers outnumber *Champions* (24.81% vs. 20.25%), putting **~£2.79M** in historical revenue at risk of churn.
+**Main takeaways:**
+- The business closely follows the 80/20 rule: roughly a quarter of the customer base (*Champions* plus the top *At Risk* buyers) brings in 80% of sales.
+- There are more *At Risk* customers than *Champions* (24.81% vs. 20.25%), which puts a big chunk of past revenue in danger of churning.
 
 ## Recommended Actions
 - **Champions & Trend-Driven:** Tiered VIP loyalty program, early access to new collections, and personalized cross-selling (avoid heavy discounting).
